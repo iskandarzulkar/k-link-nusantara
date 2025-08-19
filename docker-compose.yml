@@ -1,0 +1,11 @@
+version: '3.9'
+
+services:
+  app:
+    build: .
+    container_name: k-link-app
+    ports:
+      - "8181:8181"
+    restart: unless-stopped
+    environment:
+      - ENV=production

@@ -1,0 +1,414 @@
+{
+	"info": {
+		"_postman_id": "8e7bcfc2-fba0-4cde-bdcd-1ec498a59bb1",
+		"name": "k-link",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "8327926"
+	},
+	"item": [
+		{
+			"name": "Product",
+			"item": [
+				{
+					"name": "Create",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NTU2NzQ2MzEsImlkIjoiNjhhNDEzZjhmNjY0ZTllODEyZjkxNDAxIiwicm9sZSI6IlN1cGVyIEFkbWluIiwidXNlcm5hbWUiOiJpc2thbmRhciJ9.9VcN-nGpYnAL1Tkn2kEQM1hImXUSHrLGKxo8HawLPSI   ",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"product1\",\r\n    \"price\" : 100000,\r\n    \"qty\": 10\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{BASE_URL}}/product/create",
+							"host": [
+								"{{BASE_URL}}"
+							],
+							"path": [
+								"product",
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NTU2ODA2MjksImlkIjoiNjhhNDEzZjhmNjY0ZTllODEyZjkxNDAxIiwicm9sZSI6IlN1cGVyIEFkbWluIiwidXNlcm5hbWUiOiJpc2thbmRhciJ9.d89Ax4pZBxF5XmMSd0i0Vm3VVf1lk6NAVfH8cqdeMhw",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"product1\",\r\n    \"price\" : 100000,\r\n    \"qty\": 10\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{BASE_URL}}/product",
+							"host": [
+								"{{BASE_URL}}"
+							],
+							"path": [
+								"product"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get By Id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NTU2ODA2MjksImlkIjoiNjhhNDEzZjhmNjY0ZTllODEyZjkxNDAxIiwicm9sZSI6IlN1cGVyIEFkbWluIiwidXNlcm5hbWUiOiJpc2thbmRhciJ9.d89Ax4pZBxF5XmMSd0i0Vm3VVf1lk6NAVfH8cqdeMhw",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"product1\",\r\n    \"price\" : 100000,\r\n    \"qty\": 10\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{BASE_URL}}/product/68a43f97b21ece9b96b04362",
+							"host": [
+								"{{BASE_URL}}"
+							],
+							"path": [
+								"product",
+								"68a43f97b21ece9b96b04362"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NTU2ODA2MjksImlkIjoiNjhhNDEzZjhmNjY0ZTllODEyZjkxNDAxIiwicm9sZSI6IlN1cGVyIEFkbWluIiwidXNlcm5hbWUiOiJpc2thbmRhciJ9.d89Ax4pZBxF5XmMSd0i0Vm3VVf1lk6NAVfH8cqdeMhw",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"product2\",\r\n    \"price\" : 200000,\r\n    \"qty\": 10\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{BASE_URL}}/product/update/68a43f97b21ece9b96b04362",
+							"host": [
+								"{{BASE_URL}}"
+							],
+							"path": [
+								"product",
+								"update",
+								"68a43f97b21ece9b96b04362"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NTU2ODA2MjksImlkIjoiNjhhNDEzZjhmNjY0ZTllODEyZjkxNDAxIiwicm9sZSI6IlN1cGVyIEFkbWluIiwidXNlcm5hbWUiOiJpc2thbmRhciJ9.d89Ax4pZBxF5XmMSd0i0Vm3VVf1lk6NAVfH8cqdeMhw",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{BASE_URL}}/product/delete/68a43f97b21ece9b96b04362",
+							"host": [
+								"{{BASE_URL}}"
+							],
+							"path": [
+								"product",
+								"delete",
+								"68a43f97b21ece9b96b04362"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Admin",
+			"item": [
+				{
+					"name": "Register",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"username\": \"iskandar\",\r\n    \"password\": \"abc5dasar\",\r\n    \"role\": \"Super Admin\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{BASE_URL}}/admin/register",
+							"host": [
+								"{{BASE_URL}}"
+							],
+							"path": [
+								"admin",
+								"register"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Login",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Member",
+			"item": [
+				{
+					"name": "Get Data Member",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NTU2ODA2MjksImlkIjoiNjhhNDEzZjhmNjY0ZTllODEyZjkxNDAxIiwicm9sZSI6IlN1cGVyIEFkbWluIiwidXNlcm5hbWUiOiJpc2thbmRhciJ9.d89Ax4pZBxF5XmMSd0i0Vm3VVf1lk6NAVfH8cqdeMhw",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"product1\",\r\n    \"price\" : 100000,\r\n    \"qty\": 10\r\n}"
+						},
+						"url": {
+							"raw": "{{BASE_URL}}/member",
+							"host": [
+								"{{BASE_URL}}"
+							],
+							"path": [
+								"member"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Member",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NTU2ODA2MjksImlkIjoiNjhhNDEzZjhmNjY0ZTllODEyZjkxNDAxIiwicm9sZSI6IlN1cGVyIEFkbWluIiwidXNlcm5hbWUiOiJpc2thbmRhciJ9.d89Ax4pZBxF5XmMSd0i0Vm3VVf1lk6NAVfH8cqdeMhw",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"nama_member\": \"member1\",\r\n  \"no_ktp\": \"1306957787978\",\r\n  \"ttl\": \"Jakarta, 19-Agustus-2025\",\r\n  \"no_handphone\": \"082187898789\",\r\n  \"email\": \"member1@gmail.com\",\r\n  \"alamat\": {\r\n    \"jalan\": \"Jl.Kebahagian\",\r\n    \"no\": \"31\",\r\n    \"rt\": \"01\",\r\n    \"rw\": \"01\",\r\n    \"kode_pos\": \"101\",\r\n    \"kelurahan\": \"pesingan\",\r\n    \"kecamatan\": \"di pesingan\",\r\n    \"kota\": \"Jakarta\",\r\n    \"provinsi\": \"DKI Jakarta\"\r\n  },\r\n  \"bank\": {\r\n    \"nama_bank\": \"BCA\",\r\n    \"no_rekening\": \"5767877678\"\r\n  },\r\n  \"id_member_ref\": \"\",\r\n  \"nama_member_ref\": \"\",\r\n  \"status_aktivasi\":  {\r\n            \"id\": \"68a44a4e71e9c256fc3393e6\",\r\n            \"wilayah\": \"wil.A\",\r\n            \"paket_aktivasi\": \"Fast Track\",\r\n            \"level\": \"Silver\",\r\n            \"price\": 1450000\r\n        }\r\n}\r\n"
+						},
+						"url": {
+							"raw": "{{BASE_URL}}/member/create",
+							"host": [
+								"{{BASE_URL}}"
+							],
+							"path": [
+								"member",
+								"create"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Paket",
+			"item": [
+				{
+					"name": "Create Copy",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NTU2NzQ2MzEsImlkIjoiNjhhNDEzZjhmNjY0ZTllODEyZjkxNDAxIiwicm9sZSI6IlN1cGVyIEFkbWluIiwidXNlcm5hbWUiOiJpc2thbmRhciJ9.9VcN-nGpYnAL1Tkn2kEQM1hImXUSHrLGKxo8HawLPSI   ",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"product1\",\r\n    \"price\" : 100000,\r\n    \"qty\": 10\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{BASE_URL}}/aktivasi/create?Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NTU2NzQ2MzEsImlkIjoiNjhhNDEzZjhmNjY0ZTllODEyZjkxNDAxIiwicm9sZSI6IlN1cGVyIEFkbWluIiwidXNlcm5hbWUiOiJpc2thbmRhciJ9.9VcN-nGpYnAL1Tkn2kEQM1hImXUSHrLGKxo8HawLPSI   ",
+							"host": [
+								"{{BASE_URL}}"
+							],
+							"path": [
+								"aktivasi",
+								"create"
+							],
+							"query": [
+								{
+									"key": "Authorization",
+									"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NTU2NzQ2MzEsImlkIjoiNjhhNDEzZjhmNjY0ZTllODEyZjkxNDAxIiwicm9sZSI6IlN1cGVyIEFkbWluIiwidXNlcm5hbWUiOiJpc2thbmRhciJ9.9VcN-nGpYnAL1Tkn2kEQM1hImXUSHrLGKxo8HawLPSI   "
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{BASE_URL}}/aktivasi?Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NTU2NzQ2MzEsImlkIjoiNjhhNDEzZjhmNjY0ZTllODEyZjkxNDAxIiwicm9sZSI6IlN1cGVyIEFkbWluIiwidXNlcm5hbWUiOiJpc2thbmRhciJ9.9VcN-nGpYnAL1Tkn2kEQM1hImXUSHrLGKxo8HawLPSI   ",
+							"host": [
+								"{{BASE_URL}}"
+							],
+							"path": [
+								"aktivasi"
+							],
+							"query": [
+								{
+									"key": "Authorization",
+									"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NTU2NzQ2MzEsImlkIjoiNjhhNDEzZjhmNjY0ZTllODEyZjkxNDAxIiwicm9sZSI6IlN1cGVyIEFkbWluIiwidXNlcm5hbWUiOiJpc2thbmRhciJ9.9VcN-nGpYnAL1Tkn2kEQM1hImXUSHrLGKxo8HawLPSI   "
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Order",
+			"item": [
+				{
+					"name": "New Request",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NTU2ODA2MjksImlkIjoiNjhhNDEzZjhmNjY0ZTllODEyZjkxNDAxIiwicm9sZSI6IlN1cGVyIEFkbWluIiwidXNlcm5hbWUiOiJpc2thbmRhciJ9.d89Ax4pZBxF5XmMSd0i0Vm3VVf1lk6NAVfH8cqdeMhw",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"nama_member\": \"member1\",\r\n  \"no_ktp\": \"1306957787978\",\r\n  \"ttl\": \"Jakarta, 19-Agustus-2025\",\r\n  \"no_handphone\": \"082187898789\",\r\n  \"email\": \"member1@gmail.com\",\r\n  \"alamat\": {\r\n    \"jalan\": \"Jl.Kebahagian\",\r\n    \"no\": \"31\",\r\n    \"rt\": \"01\",\r\n    \"rw\": \"01\",\r\n    \"kode_pos\": \"101\",\r\n    \"kelurahan\": \"pesingan\",\r\n    \"kecamatan\": \"di pesingan\",\r\n    \"kota\": \"Jakarta\",\r\n    \"provinsi\": \"DKI Jakarta\"\r\n  },\r\n  \"bank\": {\r\n    \"nama_bank\": \"BCA\",\r\n    \"no_rekening\": \"5767877678\"\r\n  },\r\n  \"id_member_ref\": \"\",\r\n  \"nama_member_ref\": \"\",\r\n  \"status_aktivasi\":  {\r\n            \"id\": \"68a44a4e71e9c256fc3393e6\",\r\n            \"wilayah\": \"wil.A\",\r\n            \"paket_aktivasi\": \"Fast Track\",\r\n            \"level\": \"Silver\",\r\n            \"price\": 1450000\r\n        }\r\n}\r\n"
+						},
+						"url": {
+							"raw": "{{BASE_URL}}/order/create",
+							"host": [
+								"{{BASE_URL}}"
+							],
+							"path": [
+								"order",
+								"create"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Invoice",
+			"item": [
+				{
+					"name": "New Request",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{BASE_URL}}/invoice/create",
+							"host": [
+								"{{BASE_URL}}"
+							],
+							"path": [
+								"invoice",
+								"create"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
